@@ -1,0 +1,222 @@
+﻿kabupaten_kota,tahun,jenis_wilayah,subwilayah,periode,persen_miskin,ipm,kategori_ipm,metode_ipm,tpt_agustus,pdrb_per_kapita_ribu_rp,status_pdrb,sumber_miskin,sumber_ipm,sumber_tpt,sumber_pdrb
+Tanah Laut,2010,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.12,,,,3.87,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tanah Laut,2011,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.85,,,,4.93,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tanah Laut,2012,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.55,,,,4.05,28294.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Laut,2013,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.33,,,,2.99,29998.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Laut,2014,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.38,66.5,Sedang,UHH SP2010,2.93,31980.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Laut,2015,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.58,66.99,Sedang,UHH SP2010,4.53,33310.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Laut,2016,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.65,67.44,Sedang,UHH SP2010,,34599.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Tanah Laut,2017,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.6,68.0,Sedang,UHH SP2010,3.7,36878.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Tanah Laut,2018,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.4,68.49,Sedang,UHH SP2010,3.28,39037.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tanah Laut,2019,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.51,69.04,Sedang,UHH SP2010,3.38,40773.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tanah Laut,2020,Kabupaten,Banjarbakula,Pandemi (2020-2021),4.26,69.38,Sedang,UHH SP2010,3.57,39660.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Tanah Laut,2021,Kabupaten,Banjarbakula,Pandemi (2020-2021),4.57,71.86,Tinggi,UHH LF SP2020,3.52,43502.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tanah Laut,2022,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),3.86,72.33,Tinggi,UHH LF SP2020,4.17,53319.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tanah Laut,2023,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),3.73,72.98,Tinggi,UHH LF SP2020,3.58,55872.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tanah Laut,2024,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),3.74,73.42,Tinggi,UHH LF SP2020,3.43,58233.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tanah Laut,2025,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),3.0,74.32,Tinggi,UHH LF SP2020,3.3,61730.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Tanah Laut,2026,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),3.0,75.03,Tinggi,UHH LF SP2020,3.26,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Kotabaru,2010,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.45,,,,4.81,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kotabaru,2011,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.18,,,,6.34,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kotabaru,2012,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.85,,,,4.27,46933.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kotabaru,2013,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.73,,,,4.45,49962.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kotabaru,2014,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.76,65.76,Sedang,UHH SP2010,3.94,54036.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kotabaru,2015,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.62,66.61,Sedang,UHH SP2010,6.1,56948.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kotabaru,2016,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.56,67.1,Sedang,UHH SP2010,,59815.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Kotabaru,2017,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.38,67.79,Sedang,UHH SP2010,4.28,64398.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Kotabaru,2018,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.52,68.32,Sedang,UHH SP2010,4.71,67899.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kotabaru,2019,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.49,68.95,Sedang,UHH SP2010,4.78,71138.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kotabaru,2020,Kabupaten,Pesisir Tenggara,Pandemi (2020-2021),4.22,68.86,Sedang,UHH SP2010,4.96,73768.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Kotabaru,2021,Kabupaten,Pesisir Tenggara,Pandemi (2020-2021),4.86,70.94,Tinggi,UHH LF SP2020,5.57,80388.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kotabaru,2022,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.3,71.57,Tinggi,UHH LF SP2020,6.7,99498.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kotabaru,2023,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.32,72.01,Tinggi,UHH LF SP2020,6.08,103069.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kotabaru,2024,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.45,72.42,Tinggi,UHH LF SP2020,6.05,108005.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kotabaru,2025,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.39,73.03,Tinggi,UHH LF SP2020,5.93,115045.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Kotabaru,2026,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.13,73.75,Tinggi,UHH LF SP2020,5.73,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Banjar,2010,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),3.34,,,,3.72,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Banjar,2011,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),3.17,,,,4.35,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Banjar,2012,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.97,,,,2.56,18054.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Banjar,2013,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.84,,,,2.57,19181.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Banjar,2014,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.87,65.71,Sedang,UHH SP2010,3.29,21006.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Banjar,2015,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),3.26,66.39,Sedang,UHH SP2010,3.44,22511.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Banjar,2016,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),3.1,66.87,Sedang,UHH SP2010,,23692.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Banjar,2017,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.96,67.77,Sedang,UHH SP2010,3.11,25215.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Banjar,2018,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.7,68.32,Sedang,UHH SP2010,2.9,26842.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Banjar,2019,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),2.72,68.94,Sedang,UHH SP2010,2.89,28532.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Banjar,2020,Kabupaten,Banjarbakula,Pandemi (2020-2021),2.55,69.18,Sedang,UHH SP2010,3.87,29293.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Banjar,2021,Kabupaten,Banjarbakula,Pandemi (2020-2021),3.04,72.4,Tinggi,UHH LF SP2020,3.98,31308.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Banjar,2022,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),2.79,73.25,Tinggi,UHH LF SP2020,2.72,36189.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Banjar,2023,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),2.44,74.01,Tinggi,UHH LF SP2020,2.73,38265.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Banjar,2024,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),2.36,74.41,Tinggi,UHH LF SP2020,2.71,40027.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Banjar,2025,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),2.74,75.11,Tinggi,UHH LF SP2020,2.76,41993.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Banjar,2026,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),2.4,75.55,Tinggi,UHH LF SP2020,2.75,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Barito Kuala,2010,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.72,,,,4.25,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Barito Kuala,2011,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.41,,,,4.17,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Barito Kuala,2012,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.12,,,,4.39,15877.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Barito Kuala,2013,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.12,,,,3.24,16919.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Barito Kuala,2014,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.19,62.56,Sedang,UHH SP2010,2.21,18758.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Barito Kuala,2015,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.37,63.53,Sedang,UHH SP2010,1.99,20955.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Barito Kuala,2016,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.22,64.33,Sedang,UHH SP2010,,22637.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Barito Kuala,2017,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),5.13,64.93,Sedang,UHH SP2010,3.99,24314.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Barito Kuala,2018,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.56,65.91,Sedang,UHH SP2010,2.85,25986.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Barito Kuala,2019,Kabupaten,Banjarbakula,Pra-pandemi (2010-2019),4.63,66.24,Sedang,UHH SP2010,2.39,28022.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Barito Kuala,2020,Kabupaten,Banjarbakula,Pandemi (2020-2021),4.51,66.22,Sedang,UHH SP2010,2.93,27908.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Barito Kuala,2021,Kabupaten,Banjarbakula,Pandemi (2020-2021),5.11,69.08,Sedang,UHH LF SP2020,3.22,28971.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Barito Kuala,2022,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),4.75,69.87,Sedang,UHH LF SP2020,3.63,30692.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Barito Kuala,2023,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),4.6,70.67,Tinggi,UHH LF SP2020,3.42,32389.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Barito Kuala,2024,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),4.36,71.4,Tinggi,UHH LF SP2020,3.41,34290.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Barito Kuala,2025,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),4.31,72.05,Tinggi,UHH LF SP2020,3.23,36345.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Barito Kuala,2026,Kabupaten,Banjarbakula,Pasca-pandemi (2022-2026),4.27,72.66,Tinggi,UHH LF SP2020,3.15,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Tapin,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.57,,,,6.13,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tapin,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.29,,,,5.54,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tapin,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),4.99,,,,6.69,29053.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tapin,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.41,,,,5.24,30990.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tapin,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.63,66.99,Sedang,UHH SP2010,1.79,34280.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tapin,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.88,67.67,Sedang,UHH SP2010,5.14,35619.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tapin,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.7,68.05,Sedang,UHH SP2010,,37417.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Tapin,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.77,68.7,Sedang,UHH SP2010,4.39,39807.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Tapin,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.7,69.53,Sedang,UHH SP2010,4.02,42305.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tapin,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),3.41,70.13,Tinggi,UHH SP2010,3.65,44548.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tapin,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),3.06,70.11,Tinggi,UHH SP2010,3.73,44425.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Tapin,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),3.6,71.9,Tinggi,UHH LF SP2020,4.96,49019.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tapin,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.6,72.61,Tinggi,UHH LF SP2020,4.15,65826.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tapin,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.19,73.52,Tinggi,UHH LF SP2020,3.93,69702.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tapin,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.33,74.06,Tinggi,UHH LF SP2020,3.86,72420.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tapin,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),2.91,74.98,Tinggi,UHH LF SP2020,3.69,76197.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Tapin,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),2.66,75.52,Tinggi,UHH LF SP2020,3.65,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Hulu Sungai Selatan,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.66,,,,4.2,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Selatan,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.25,,,,5.63,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Selatan,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.9,,,,5.67,15743.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Selatan,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.67,,,,4.22,17154.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Selatan,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.77,65.25,Sedang,UHH SP2010,2.64,18970.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Selatan,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.45,66.31,Sedang,UHH SP2010,2.84,21052.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Selatan,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.29,67.52,Sedang,UHH SP2010,,22613.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Hulu Sungai Selatan,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.8,67.8,Sedang,UHH SP2010,2.02,24315.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Hulu Sungai Selatan,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.21,68.41,Sedang,UHH SP2010,2.33,26181.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Selatan,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.33,68.8,Sedang,UHH SP2010,2.43,27970.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Selatan,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),5.17,68.85,Sedang,UHH SP2010,2.24,28837.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Hulu Sungai Selatan,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),4.84,71.93,Tinggi,UHH LF SP2020,2.44,30944.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Selatan,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.54,72.47,Tinggi,UHH LF SP2020,2.29,36208.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Selatan,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.01,73.21,Tinggi,UHH LF SP2020,2.12,38839.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Selatan,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.38,73.95,Tinggi,UHH LF SP2020,2.11,41450.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Selatan,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.12,74.81,Tinggi,UHH LF SP2020,2.2,43972.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Hulu Sungai Selatan,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),3.12,75.51,Tinggi,UHH LF SP2020,2.18,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Hulu Sungai Tengah,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.32,,,,6.28,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Tengah,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.98,,,,5.59,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Tengah,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.68,,,,4.8,14468.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Tengah,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.57,,,,1.67,15799.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Tengah,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.65,65.37,Sedang,UHH SP2010,4.05,17657.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Tengah,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.81,66.56,Sedang,UHH SP2010,2.97,19731.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Tengah,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.18,67.07,Sedang,UHH SP2010,,21443.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Hulu Sungai Tengah,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.09,67.78,Sedang,UHH SP2010,4.13,22927.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Hulu Sungai Tengah,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.01,68.32,Sedang,UHH SP2010,3.48,24424.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Tengah,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.93,68.8,Sedang,UHH SP2010,2.8,26219.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Tengah,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),5.64,68.84,Sedang,UHH SP2010,3.9,27294.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Hulu Sungai Tengah,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),6.18,71.67,Tinggi,UHH LF SP2020,3.76,28339.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Tengah,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.92,72.32,Tinggi,UHH LF SP2020,3.35,30152.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Tengah,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.84,72.76,Tinggi,UHH LF SP2020,3.26,32285.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Tengah,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.81,73.33,Tinggi,UHH LF SP2020,3.2,34849.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Tengah,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.03,74.26,Tinggi,UHH LF SP2020,3.12,37586.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Hulu Sungai Tengah,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.93,74.77,Tinggi,UHH LF SP2020,3.06,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Hulu Sungai Utara,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.76,,,,3.14,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Utara,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.31,,,,4.23,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Hulu Sungai Utara,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.94,,,,3.53,11697.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Utara,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.92,,,,2.72,12700.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Utara,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.0,61.32,Sedang,UHH SP2010,3.37,14155.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Utara,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.07,62.49,Sedang,UHH SP2010,3.14,15810.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Hulu Sungai Utara,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.76,63.38,Sedang,UHH SP2010,,16914.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Hulu Sungai Utara,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.65,64.21,Sedang,UHH SP2010,4.11,18094.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Hulu Sungai Utara,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.38,65.06,Sedang,UHH SP2010,3.76,19496.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Utara,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.5,65.49,Sedang,UHH SP2010,3.35,21112.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Hulu Sungai Utara,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),6.14,65.59,Sedang,UHH SP2010,4.49,21954.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Hulu Sungai Utara,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),6.83,69.63,Sedang,UHH LF SP2020,4.8,22931.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Utara,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),6.49,70.33,Tinggi,UHH LF SP2020,4.64,24459.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Hulu Sungai Utara,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),6.25,71.12,Tinggi,UHH LF SP2020,3.85,26132.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Utara,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.75,71.74,Tinggi,UHH LF SP2020,3.73,27910.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Hulu Sungai Utara,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.81,72.67,Tinggi,UHH LF SP2020,3.79,29879.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Hulu Sungai Utara,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.52,73.54,Tinggi,UHH LF SP2020,3.72,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Tabalong,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.53,,,,3.52,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tabalong,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.22,,,,4.42,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tabalong,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.83,,,,4.58,56747.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tabalong,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.15,,,,2.11,59607.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tabalong,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.21,68.36,Sedang,UHH SP2010,4.12,62504.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tabalong,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.59,69.35,Sedang,UHH SP2010,3.15,61966.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tabalong,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.35,70.07,Tinggi,UHH SP2010,,62745.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Tabalong,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.09,70.76,Tinggi,UHH SP2010,3.88,65606.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Tabalong,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.95,71.14,Tinggi,UHH SP2010,3.01,69055.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tabalong,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.01,71.78,Tinggi,UHH SP2010,3.18,72057.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tabalong,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),5.72,72.19,Tinggi,UHH SP2010,3.07,70285.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Tabalong,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),6.27,74.25,Tinggi,UHH LF SP2020,3.43,77830.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tabalong,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.87,74.82,Tinggi,UHH LF SP2020,4.46,112270.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tabalong,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.77,75.43,Tinggi,UHH LF SP2020,3.6,117748.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tabalong,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.64,75.97,Tinggi,UHH LF SP2020,3.44,122313.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tabalong,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.67,76.94,Tinggi,UHH LF SP2020,3.48,126520.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Tabalong,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.49,77.54,Tinggi,UHH LF SP2020,3.28,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Tanah Bumbu,2010,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),6.48,,,,8.76,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tanah Bumbu,2011,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),6.17,,,,7.34,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Tanah Bumbu,2012,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.47,,,,8.43,45494.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Bumbu,2013,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.2,,,,7.14,46579.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Bumbu,2014,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.21,66.94,Sedang,UHH SP2010,4.76,48943.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Bumbu,2015,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.55,67.58,Sedang,UHH SP2010,8.44,49293.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Tanah Bumbu,2016,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),5.27,68.28,Sedang,UHH SP2010,,49532.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Tanah Bumbu,2017,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.99,69.12,Sedang,UHH SP2010,6.53,52044.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Tanah Bumbu,2018,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.88,70.05,Tinggi,UHH SP2010,6.26,54239.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tanah Bumbu,2019,Kabupaten,Pesisir Tenggara,Pra-pandemi (2010-2019),4.85,70.5,Tinggi,UHH SP2010,6.05,53929.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Tanah Bumbu,2020,Kabupaten,Pesisir Tenggara,Pandemi (2020-2021),4.6,70.71,Tinggi,UHH SP2010,6.95,61949.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Tanah Bumbu,2021,Kabupaten,Pesisir Tenggara,Pandemi (2020-2021),4.82,72.55,Tinggi,UHH LF SP2020,6.83,69333.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tanah Bumbu,2022,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.26,73.34,Tinggi,UHH LF SP2020,6.89,95160.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Tanah Bumbu,2023,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),4.12,73.86,Tinggi,UHH LF SP2020,6.56,99813.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tanah Bumbu,2024,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),3.41,74.5,Tinggi,UHH LF SP2020,6.37,104302.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Tanah Bumbu,2025,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),3.13,75.09,Tinggi,UHH LF SP2020,6.05,110383.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Tanah Bumbu,2026,Kabupaten,Pesisir Tenggara,Pasca-pandemi (2022-2026),2.98,75.53,Tinggi,UHH LF SP2020,6.0,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Balangan,2010,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.74,,,,2.45,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Balangan,2011,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),7.31,,,,1.7,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Balangan,2012,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.85,,,,3.81,67366.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Balangan,2013,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.17,,,,2.72,72706.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Balangan,2014,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),6.29,64.44,Sedang,UHH SP2010,1.34,77082.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Balangan,2015,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.87,65.34,Sedang,UHH SP2010,4.31,74951.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Balangan,2016,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.67,66.25,Sedang,UHH SP2010,,75028.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Balangan,2017,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.68,67.25,Sedang,UHH SP2010,1.9,78914.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Balangan,2018,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.59,67.88,Sedang,UHH SP2010,2.24,83021.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Balangan,2019,Kabupaten,Hulu Sungai (Banua Enam),Pra-pandemi (2010-2019),5.55,68.39,Sedang,UHH SP2010,2.28,84738.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Balangan,2020,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),5.32,68.82,Sedang,UHH SP2010,2.46,82540.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Balangan,2021,Kabupaten,Hulu Sungai (Banua Enam),Pandemi (2020-2021),6.07,71.58,Tinggi,UHH LF SP2020,2.44,93645.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Balangan,2022,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.83,72.2,Tinggi,UHH LF SP2020,3.98,148029.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Balangan,2023,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),5.22,72.97,Tinggi,UHH LF SP2020,2.7,153372.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Balangan,2024,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.87,73.83,Tinggi,UHH LF SP2020,2.69,157579.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Balangan,2025,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.64,74.78,Tinggi,UHH LF SP2020,2.74,163763.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Balangan,2026,Kabupaten,Hulu Sungai (Banua Enam),Pasca-pandemi (2022-2026),4.38,75.5,Tinggi,UHH LF SP2020,2.68,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Kota Banjarmasin,2010,Kota,Banjarbakula,Pra-pandemi (2010-2019),5.04,,,,7.34,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kota Banjarmasin,2011,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.77,,,,10.79,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kota Banjarmasin,2012,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.51,,,,7.01,24988.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarmasin,2013,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.21,,,,5.04,27301.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarmasin,2014,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.27,74.94,Tinggi,UHH SP2010,6.02,30651.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarmasin,2015,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.44,75.41,Tinggi,UHH SP2010,8.3,34093.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarmasin,2016,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.22,75.94,Tinggi,UHH SP2010,,36970.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Kota Banjarmasin,2017,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.19,76.46,Tinggi,UHH SP2010,8.87,40183.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Kota Banjarmasin,2018,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.18,76.83,Tinggi,UHH SP2010,8.01,43366.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kota Banjarmasin,2019,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.2,77.16,Tinggi,UHH SP2010,7.49,46979.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kota Banjarmasin,2020,Kota,Banjarbakula,Pandemi (2020-2021),4.39,77.1,Tinggi,UHH SP2010,8.32,49815.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Kota Banjarmasin,2021,Kota,Banjarbakula,Pandemi (2020-2021),4.89,79.09,Tinggi,UHH LF SP2020,8.47,52333.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kota Banjarmasin,2022,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.74,79.46,Tinggi,UHH LF SP2020,6.96,57991.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kota Banjarmasin,2023,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.63,79.98,Tinggi,UHH LF SP2020,6.7,63095.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kota Banjarmasin,2024,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.58,80.53,Sangat tinggi,UHH LF SP2020,6.56,68285.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kota Banjarmasin,2025,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.52,80.88,Sangat tinggi,UHH LF SP2020,6.49,73747.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Kota Banjarmasin,2026,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.25,81.41,Sangat tinggi,UHH LF SP2020,6.48,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
+Kota Banjarbaru,2010,Kota,Banjarbakula,Pra-pandemi (2010-2019),5.98,,,,8.1,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kota Banjarbaru,2011,Kota,Banjarbakula,Pra-pandemi (2010-2019),5.68,,,,9.56,,,BPS Kalsel query builder,,BPS Kalsel query builder,
+Kota Banjarbaru,2012,Kota,Banjarbakula,Pra-pandemi (2010-2019),5.16,,,,8.46,20404.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarbaru,2013,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.5,,,,2.59,22400.0,dihitung sendiri,BPS Kalsel query builder,,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarbaru,2014,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.35,77.3,Tinggi,UHH SP2010,5.35,24800.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2016,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarbaru,2015,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.9,77.56,Tinggi,UHH SP2010,5.67,27740.0,dihitung sendiri,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,dihitung: PDRB ADHB (Dalam Angka) / penduduk proyeksi SP2020
+Kota Banjarbaru,2016,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.62,77.96,Tinggi,UHH SP2010,,29713.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,,Dalam Angka 2021
+Kota Banjarbaru,2017,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.68,78.32,Tinggi,UHH SP2010,5.51,31931.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,BPS Kalsel query builder,Dalam Angka 2021
+Kota Banjarbaru,2018,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.19,78.83,Tinggi,UHH SP2010,5.11,34172.0,BPS,BPS Kalsel query builder,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kota Banjarbaru,2019,Kota,Banjarbakula,Pra-pandemi (2010-2019),4.3,79.22,Tinggi,UHH SP2010,4.93,37251.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2023
+Kota Banjarbaru,2020,Kota,Banjarbakula,Pandemi (2020-2021),4.01,79.1,Tinggi,UHH SP2010,5.54,37852.0,BPS,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2021,Dalam Angka 2025
+Kota Banjarbaru,2021,Kota,Banjarbakula,Pandemi (2020-2021),4.4,80.41,Sangat tinggi,UHH LF SP2020,5.7,38867.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kota Banjarbaru,2022,Kota,Banjarbakula,Pasca-pandemi (2022-2026),4.17,80.82,Sangat tinggi,UHH LF SP2020,5.47,44860.0,BPS,Dalam Angka 2023,Dalam Angka 2025,Dalam Angka 2023,Dalam Angka 2026
+Kota Banjarbaru,2023,Kota,Banjarbakula,Pasca-pandemi (2022-2026),3.92,81.25,Sangat tinggi,UHH LF SP2020,5.01,49712.0,BPS,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kota Banjarbaru,2024,Kota,Banjarbakula,Pasca-pandemi (2022-2026),3.79,81.65,Sangat tinggi,UHH LF SP2020,4.93,53088.0,sementara,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2025,Dalam Angka 2026
+Kota Banjarbaru,2025,Kota,Banjarbakula,Pasca-pandemi (2022-2026),3.44,82.2,Sangat tinggi,UHH LF SP2020,4.75,55615.0,sementara,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,Dalam Angka 2026
+Kota Banjarbaru,2026,Kota,Banjarbakula,Pasca-pandemi (2022-2026),3.19,82.8,Sangat tinggi,UHH LF SP2020,4.34,,,BPS Kalsel query builder,BPS Kalsel query builder,BPS Kalsel query builder,
