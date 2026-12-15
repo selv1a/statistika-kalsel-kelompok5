@@ -47,7 +47,7 @@ Catatan kualitas data yang penting:
 Statistik deskriptif lengkap (A1–A8); selang kepercayaan (rata-rata dan proporsi), uji satu sampel, Welch t-test / Mann-Whitney, chi-square + Cramér's V, regresi linear sederhana, Welch ANOVA + Games-Howell, uji berpasangan, dan bootstrap (B1–B6); lalu tiga insight untuk poster (Bagian C).
 
 ## Ringkasan tiga insight
-1. **Kemiskinan turun di hampir semua daerah.** Rata-rata turun dari 4,80% (2019) ke 3,90% (2025), turun 0,9 poin (CI 95%: 0,44–1,36; uji t berpasangan, p = 0,001). Turun di 11 dari 13 daerah dan seluruhnya di bawah angka nasional 8,47%. Kota Banjarmasin naik 0,3 poin.
+1. **Kemiskinan turun di hampir semua daerah.** Rata-rata turun dari 4,80% (2019) ke 3,90% (2025), turun 0,9 poin (CI 95%: 0,44–1,36; uji t berpasangan, p = 0,001). Turun di 11 dari 13 daerah, dan pada 2025 seluruh daerah masih di bawah angka nasional 8,47%. Kota Banjarmasin naik 0,3 poin.
 2. **Kantong kemiskinan ada di Hulu Sungai (Banua Enam).** Rata-rata 2010–2026: 5,53% vs Banjarbakula 4,18%, selisih 1,35 poin yang menyempit dari 1,89 (2010) ke 0,59 (2025). Pada tingkat daerah buktinya lebih lemah (CI 95%: 0,18–2,53), dan Tapin hanya 3,75%.
 3. **IPM naik dan kemiskinan turun, tetapi belum tentu sebab-akibat.** Tiap kenaikan 1 poin IPM berkaitan dengan kemiskinan 0,10 poin lebih rendah (R² = 0,17); setelah tren waktu dihilangkan, hubungan antar-daerah tidak lagi terbukti.
 
@@ -56,5 +56,5 @@ Data observasional (tidak menunjukkan sebab-akibat), hanya 13 daerah, rata-rata 
 
 ## Sumber dan lisensi
 - **Sumber:** Badan Pusat Statistik (BPS) Provinsi Kalimantan Selatan, <https://kalsel.bps.go.id>: tabel statistik/query builder dan buku *Provinsi Kalimantan Selatan Dalam Angka* edisi 2016, 2017, 2018, 2019, 2021, 2023, 2025, 2026. Nilai acuan nasional: BPS, [*Persentase Penduduk Miskin Maret 2025 turun menjadi 8,47 persen*](https://www.bps.go.id/id/pressrelease/2025/07/25/2518/persentase-penduduk-miskin-maret-2025) (25 Juli 2025).
-- **Ketentuan penggunaan:** data statistik BPS bersifat publik dan tunduk pada [Ketentuan Penggunaan BPS](https://www.bps.go.id/id/term-of-use). Di sini data dipakai untuk tugas akademik non-komersial dengan mencantumkan BPS sebagai sumber. Kami tidak menemukan lisensi Creative Commons yang eksplisit untuk tabel-tabel ini.
+- **Ketentuan penggunaan:** menurut [Ketentuan Penggunaan BPS](https://www.bps.go.id/id/term-of-use), materi di situs BPS, termasuk data statistik, publikasi, dan bagan, tunduk pada hak cipta yang dipegang Pemerintah Indonesia/BPS. Kami tidak menemukan lisensi Creative Commons yang eksplisit untuk tabel-tabel ini. Data dipakai hanya untuk tugas akademik non-komersial dengan mencantumkan BPS sebagai sumber, tanpa menyiratkan bahwa BPS mendukung analisis ini. Tabel gabungan (CSV) adalah kompilasi dan hitungan ulang kelompok kami, bukan produk resmi BPS.
 - **Buku BPS (PDF) tidak diunggah** ke repositori ini karena ukurannya besar (sekitar 108 MB). Buku yang dipakai: *Province in Figures* 2016, 2021, 2023, 2025 dan *Provinsi Kalimantan Selatan Dalam Angka* 2017, 2018, 2019, 2026; semuanya dapat diunduh dari situs BPS Kalsel.
