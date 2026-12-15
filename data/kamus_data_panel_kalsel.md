@@ -1,6 +1,6 @@
 # Kamus Data: Panel 13 Kabupaten/Kota Kalimantan Selatan, 2010–2026
 
-File data: `panel_kalsel_kabkota_2010_2026.csv` (UTF-8, pemisah koma, sel kosong = data tidak tersedia)
+File data: `panel_kalsel_kabkota_2010_2026.csv` (UTF-8 dengan BOM, pemisah koma, sel kosong = data tidak tersedia). Bila dibaca di Python dan nama kolom pertama tampak aneh, pakai `pd.read_csv(..., encoding="utf-8-sig")`.
 
 - Unit pengamatan: satu kabupaten/kota pada satu tahun
 - Jumlah baris: 221 (13 kab/kota × 17 tahun)
@@ -17,12 +17,19 @@ File data: `panel_kalsel_kabkota_2010_2026.csv` (UTF-8, pemisah koma, sel kosong
 | periode | Pra-pandemi (2010–2019), Pandemi (2020–2021), Pasca-pandemi (2022–2026) | – | Ordinal | 0 |
 | persen_miskin | Persentase penduduk miskin (P0), Susenas Maret | persen | Rasio | 0 |
 | ipm | Indeks Pembangunan Manusia (metode baru) | indeks 0–100 | Interval | 52 (2010–2013) |
-| kategori_ipm | Kategori BPS: Rendah <60, Sedang 60–<70, Tinggi 70–<80, Sangat tinggi ≥80 | – | Ordinal | 52 |
+| kategori_ipm | Kategori BPS: Rendah <60, Sedang 60–<70, Tinggi 70–<80, Sangat tinggi ≥80. Pada data ini hanya muncul Sedang (70), Tinggi (90), dan Sangat tinggi (9) | – | Ordinal | 52 |
 | metode_ipm | UHH SP2010 (2014–2020) atau UHH LF SP2020 (2021–2026) | – | Nominal | 52 |
 | tpt_agustus | Tingkat Pengangguran Terbuka, Sakernas Agustus | persen | Rasio | 13 (2016) |
 | pdrb_per_kapita_ribu_rp | PDRB per kapita atas dasar harga berlaku | ribu rupiah | Rasio | 39 (2010–2011, 2026) |
 | status_pdrb | BPS / dihitung sendiri (2012–2015) / sementara (2024–2025) | – | Nominal | 39 |
 | sumber_miskin, sumber_ipm, sumber_tpt, sumber_pdrb | Asal tiap angka (file query builder atau edisi buku) | – | Nominal | sesuai kolom nilainya |
+
+## Kolom turunan (dibuat di notebook, tidak ada di CSV)
+
+| Kolom | Rumus | Kegunaan |
+|---|---|---|
+| pdrb_per_kapita_juta_rp | pdrb_per_kapita_ribu_rp ÷ 1000 | Satuan lebih mudah dibaca di grafik |
+| kategori_ipm_2 | "Tinggi ke atas" bila ipm ≥ 70, selain itu "Sedang" | Menggabungkan "Tinggi" dan "Sangat tinggi" agar syarat chi-square (frekuensi harapan ≥ 5) terpenuhi di B4 |
 
 ## Catatan kualitas data (bahan bagian A2)
 
@@ -51,3 +58,9 @@ File data: `panel_kalsel_kabkota_2010_2026.csv` (UTF-8, pemisah koma, sel kosong
 - TPT Agustus: Query Builder 13.11.30 (2010–2015, 2017, 2025, 2026), buku 2021 (2018–2020), 2023 (2021–2022), 2025 (2023–2024)
 - PDRB per kapita: buku 2021, 2023, 2025, 2026 (angka resmi); buku 2016, 2017, 2018, 2019 (PDRB total 2012–2015)
 - Jumlah penduduk 2012–2015: Proyeksi SP2020 Jumlah Penduduk Menurut Kelompok Umur dan Kabupaten/Kota (baris Total)
+
+## Sitasi dan ketentuan penggunaan
+
+- Sitasi yang disarankan: Badan Pusat Statistik Provinsi Kalimantan Selatan. *Persentase Penduduk Miskin, IPM, Tingkat Pengangguran Terbuka, dan PDRB per Kapita Menurut Kabupaten/Kota, 2010–2026* (kompilasi penulis dari tabel statistik dan buku *Provinsi Kalimantan Selatan Dalam Angka*). https://kalsel.bps.go.id.
+- Dataset ini adalah **kompilasi dan penghitungan ulang oleh penyusun** dari data BPS (misalnya PDRB per kapita 2012–2015), bukan salinan satu tabel resmi. Cantumkan BPS sebagai sumber data dan periksa ketentuan penggunaan data di situs BPS sebelum dipublikasikan.
+- Angka pembanding nasional di B2 (kemiskinan Maret 2025 = 8,47%) bersumber dari BPS, *Persentase Penduduk Miskin Maret 2025* (rilis 25 Juli 2025), https://www.bps.go.id/id/pressrelease/2025/07/25/2518/persentase-penduduk-miskin-maret-2025-turun-menjadi-8-47-persen-.html.
